@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16191d">
+<title>Студио 11 с басейн и СПА до ски лифта · Банско</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* Банско Студио 11 — упътване за госта (етап 1, 17.12.2026). Модел: упътването на Спа Вила Мезинска.
+   Цветове: зимна нощ + сняг + алпийско червено (червените стрелки от снимките на пътя). */
+:root{--night:#16191d;--slate:#22272d;--slate2:#1b1f24;--snow:#f3f1ec;--red:#d2463a;--red2:#e8685b;--muted:rgba(243,241,236,.72);--line:rgba(243,241,236,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{max-width:600px;margin:0 auto;background:var(--night);color:var(--snow);font-family:'Jost',system-ui,sans-serif;font-size:17px;line-height:1.5;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.k{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--red2)}
+
+.hero{position:relative;min-height:min(76vh,620px);display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 34px;
+  background:linear-gradient(180deg,rgba(22,25,29,.65) 0%,rgba(22,25,29,.05) 24%,rgba(22,25,29,.2) 40%,rgba(22,25,29,.93) 86%,var(--night) 100%),url(img/sgrada.jpg) 62% center/cover}
+.brand{position:absolute;top:calc(18px + env(safe-area-inset-top));left:22px;font:500 14px 'Jost';letter-spacing:.34em;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.brand b{color:var(--red2);font-weight:500}
+.langb{position:absolute;top:calc(12px + env(safe-area-inset-top));right:14px;background:rgba(22,25,29,.55);border:1px solid var(--line);color:var(--snow);
+  font:500 12px 'Jost';letter-spacing:.2em;padding:9px 13px;border-radius:20px}
+.hero h1{font-family:'Forum',serif;font-weight:400;font-size:44px;line-height:1;letter-spacing:.06em;text-transform:uppercase;margin-top:10px}
+.hero .nm{font:500 21px/1.3 'Jost',sans-serif;color:#fff;margin-top:12px;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.7)}
+.hero .g{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:36px;line-height:1.15;margin-top:4px}
+.hero .d{margin-top:14px;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.today{margin-top:22px;padding:14px 16px;border-left:2px solid var(--red);background:rgba(34,39,45,.75);font-size:16px}
+.today b{color:var(--red2);font-weight:500}
+
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:rgba(22,25,29,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:8px 13px;border:1px solid var(--line);border-radius:20px;color:var(--muted)}
+nav a.on{background:var(--snow);color:var(--night);border-color:var(--snow)}
+
+section{padding:40px 20px 10px}
+h2{font-family:'Forum',serif;font-weight:400;font-size:32px;letter-spacing:.07em;text-transform:uppercase;line-height:1.05}
+.lead{color:var(--muted);margin:10px 0 18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;border-radius:8px;border:0;text-decoration:none;
+  background:var(--red);color:#fff;font:500 15px 'Jost';letter-spacing:.14em;text-transform:uppercase;margin:6px 0}
+.btn.o{background:transparent;color:var(--snow);border:1px solid var(--line)}
+.btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.navb{display:flex;gap:8px}.navb .btn{flex:1;letter-spacing:.04em;text-transform:none;font-size:16px;padding:16px 8px}
+
+.card{background:var(--slate);border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}
+.card>img{display:block;width:100%;height:auto;background:#000}
+.cb{padding:16px 16px 18px}
+.ct{font-family:'Forum',serif;font-size:22px;letter-spacing:.05em;line-height:1.15}
+ol.st{list-style:none;counter-reset:s;margin-top:10px}
+ol.st li{counter-increment:s;position:relative;padding:6px 0 6px 34px}
+ol.st li:before{content:counter(s);position:absolute;left:0;top:7px;width:23px;height:23px;border-radius:50%;background:var(--red);color:#fff;font:500 13px/23px 'Jost';text-align:center}
+ul.pl{list-style:none;margin-top:10px}ul.pl li{position:relative;padding:5px 0 5px 20px}ul.pl li:before{content:'';position:absolute;left:3px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--red2)}
+.note{margin-top:10px;color:var(--muted);font-style:italic}
+.imp{margin:14px 0;padding:14px 16px;background:rgba(210,70,58,.13);border-left:2px solid var(--red);font-size:16px}
+.imp:before{content:attr(data-h);display:block;font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--red2);margin-bottom:4px}
+
+.code{text-align:center;padding:24px 16px;border:1px solid var(--red);border-radius:10px;background:linear-gradient(180deg,#262b32,#1b1f24);margin:14px 0}
+.code .v{font-family:'Forum',serif;font-size:46px;letter-spacing:.16em;margin:8px 0 4px;word-break:break-all}
+.code .v i{font-style:normal;color:var(--red2)}
+.code.wait .v{font-size:20px;letter-spacing:.04em}
+.code small{color:var(--muted);font-size:15px;display:block}
+.keys{display:flex;justify-content:center;gap:8px;margin:14px 0 4px;flex-wrap:wrap}
+.keys span{min-width:44px;height:44px;padding:0 8px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;font:500 20px 'Jost';background:var(--slate2)}
+.keys span.a{border-color:var(--red);color:var(--red2)}
+.keys em{align-self:center;color:var(--muted);font-style:normal}
+
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;align-items:center;gap:14px;padding:12px 2px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .th{width:54px;height:54px;border-radius:8px;flex:none;background:var(--slate2) center/cover;border:1px solid var(--line);display:grid;place-items:center}
+summary .th svg{width:26px;height:26px;stroke:var(--red2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+summary .tt{flex:1;font-size:17px;line-height:1.25}
+summary .tt small{display:block;font-size:14px;color:var(--red2);letter-spacing:.06em}
+summary:after{content:'+';font-size:24px;color:var(--red2);width:20px;text-align:center}
+details[open] summary:after{content:'–'}
+details .card{margin:0 0 14px}
+.qr{display:block;width:200px;height:200px;margin:14px auto 6px;background:#fff;padding:12px;border-radius:10px}
+.vila{margin:34px 16px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#1b1f24}.vila img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.vila .cb{padding:18px 18px 20px}.vila .k{color:var(--red2);font-size:12px;letter-spacing:.2em;text-transform:uppercase}.vila h3{font:400 28px/1.15 'Forum',serif;margin:6px 0 8px}.vila p{margin:0 0 14px;color:var(--muted)}
+.wf{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-top:10px;font-size:16px}
+.wf dt{color:var(--muted)}.wf dd{font-weight:500;letter-spacing:.04em;word-break:break-all}
+.copy{margin-top:12px;font:500 14px 'Jost';letter-spacing:.14em;text-transform:uppercase;background:transparent;color:var(--red2);border:1px solid var(--red2);border-radius:20px;padding:8px 14px}
+.wx{display:flex;gap:8px;margin-top:10px}
+.wx div{flex:1;text-align:center;padding:10px 2px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+.wx b{display:block;font-family:'Forum',serif;font-size:22px;font-weight:400}
+.wx small{display:block;color:var(--muted);font-size:12px}
+
+.bye{margin:40px 20px;padding:24px 18px;text-align:center;border:1px solid var(--line);border-radius:10px}
+.bye .g{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:28px}
+footer{padding:30px 20px 120px;text-align:center;color:var(--muted);font-size:13px;letter-spacing:.2em}
+.bar{position:fixed;left:0;right:0;max-width:600px;margin:0 auto;bottom:0;z-index:6;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--night);border-top:1px solid var(--line)}
+.bar a{flex:1;margin:0;padding:13px 4px;font-size:13px;letter-spacing:.08em;gap:6px}
+.bar .btn.o{background:var(--slate2)}
+.err{padding:60px 24px;text-align:center}
+.badge{display:inline-block;font:500 13px 'Jost';letter-spacing:.2em;text-transform:uppercase;padding:5px 11px;border-radius:4px;margin-bottom:8px;background:#3d434b}
+.park.free{border-color:#3fa66b}.park.free .badge{background:#2f8a57;color:#fff}
+.park.paid{border-color:var(--red)}.park.paid .badge{background:var(--red);color:#fff}
+.pl b{color:#fff;font-weight:500}
+.kim{position:relative;container-type:inline-size}.kim img{display:block;width:100%;height:auto}
+.kov{position:absolute;left:29%;top:29.6%;width:44%;height:9.8cqw;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;justify-items:center;background:#141821;border-radius:1.6cqw;font:500 7cqw/1 'Jost',sans-serif;color:#fff;box-shadow:0 0 0 .5cqw #e0352b,0 1cqw 3cqw rgba(0,0,0,.6)}.kov b{font-weight:500}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============================================================
+   БАНСКО СТУДИО 11 — личен линк на гост (етап 1, 17.12.2026)
+   Линкът: …/#h<данни>  (име, дати, код на бравата, език — правят се в nov.html)
+   Всичко за студиото е в CFG и S по-долу (един файл, лесно се поправя).
+   ============================================================ */
+(function () {
+  var CFG = {
+    hostName: 'Ники', hostNameEn: 'Nicky', hostPhone: '+359 878 303 538',
+    checkin: '15:00', checkout: '12:00',
+    mapsLink: 'https://maps.app.goo.gl/GnebL5Lq4ivX7qnCA', // пинът на Николай от съобщенията в Airbnb
+    wazeQ: 'Maria Antoaneta Residence Bansko',
+    lat: 41.8340, lon: 23.4850,                          // за прогнозата (Банско)
+    wifiName: 'UG-0A13', wifiPassword: 'RTAR8RmdT39',     // 17.12.2026 от етикета на рутера (IMG_3713)
+    boxCode: '4156',                                       // 17.12.2026 кодът на кутията с чипа — един общ линк за всички гости; при смяна смени тук
+    hotelWifi: 'Maria Antoaneta',
+    hotelParking: { bg: '10 € на ден', en: '10 € per day' } // 17.12.2026 от Николай; плаща се на рецепцията
+  };
+  var GMAPS_Q = function (q) { return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q); };
+
+  var T = {
+    bg: { welcome: 'Добре дошли', place: 'Банско · Пирин', name: 'Студио 11 с басейн и СПА до ски лифта', nights: ['нощувка', 'нощувки'],
+      months: ['януари','февруари','март','април','май','юни','юли','август','септември','октомври','ноември','декември'],
+      days: ['Нд','Пн','Вт','Ср','Чт','Пт','Сб'],
+      arrive: 'Пристигане', tv: 'ТВ и интернет', spa: 'Спа и басейн', food: 'Храна и бар', studio: 'Студиото', ski: 'Ски', help: 'Аварии', leave: 'Напускане',
+      arriveLead: 'Студио 11 е в комплекс „Мария Антоанета Резидънс“ — на 5 минути пеша от кабинковия лифт.',
+      impH: 'Важно', imp: 'Ние сме собственици на частно студио в хотела. Моля ви, не търсете помощ от рецепцията или персонала — студиото е за самостоятелно настаняване: вратата се отваря с чип от кутията до вратата. За всичко останало пишете или се обадете на Ники (рецепцията — само за паркинга и храната).',
+      codeH: 'Кодът на кутията с чипа', codeSub: 'черната кутия вдясно от вратата · цифрите в средната редица', codeNone: 'Ники ще ви изпрати кода преди пристигането', codeOver: 'Престоят ви приключи — благодарим ви!',
+      lockH: 'Как се влиза', lock: [],
+      lockBad: 'Ако вратата не се отваря — пишете или се обадете на Ники.',
+      wifiT: 'Интернет', net: 'Мрежа', pass: 'Парола', copy: 'Копирай паролата', copied: 'Копирано ✓',
+      thanks: 'Благодарим ви, че бяхте наши гости', seeYou: 'Ще ви чакаме отново в Банско!',
+      call: 'Обадете се', open: 'Покажи на картата', forecast: 'Времето в Банско', wxOff: 'Прогнозата се зарежда, когато има интернет',
+      tBefore: function (n) { return n === 1 ? 'Очакваме ви <b>утре</b>. Настаняване след <b>' + CFG.checkin + '</b>.' : 'Очакваме ви след <b>' + n + ' дни</b>. Настаняване след <b>' + CFG.checkin + '</b>.'; },
+      tArrive: 'Очакваме ви <b>днес</b> след ' + CFG.checkin + '. Кодът за кутията с чипа е в „Пристигане“.',
+      tStay: 'Приятна почивка! Всичко за студиото е по-долу.',
+      tLast: '<b>Днес</b> тръгвате — освобождаване до <b>' + CFG.checkout + '</b>. Вижте <a href="#leave">„Напускане“</a>.',
+      tOver: 'Благодарим ви, че бяхте при нас! Ще се радваме да ви видим пак.',
+      bad: 'Линкът не е пълен. Моля, отворете го отново от съобщението на Ники.' },
+    en: { welcome: 'Welcome', place: 'Bansko · Pirin Mountains', name: 'Studio 11 with Pool & SPA by the Ski Lift', nights: ['night', 'nights'],
+      months: ['January','February','March','April','May','June','July','August','September','October','November','December'],
+      days: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
+      arrive: 'Arrival', tv: 'TV & Wi‑Fi', spa: 'Spa & pool', food: 'Food & bar', studio: 'The studio', ski: 'Ski', help: 'Emergencies', leave: 'Check-out',
+      arriveLead: 'Studio 11 is in the Maria Antoaneta Residence — a 5-minute walk from the gondola lift.',
+      impH: 'Important', imp: 'We are the owners of a private studio inside the hotel. Please do not ask the reception or hotel staff for help — the studio is self check-in: the door opens with a key fob from the box next to the door. For anything else, message or call Nicky (the reception is only for parking and meals).',
+      codeH: 'Key fob box code', codeSub: 'the black box to the right of the door · digits in the middle row', codeNone: 'Nicky will send you the code before your arrival', codeOver: 'Your stay is over — thank you!',
+      lockH: 'How to get in', lock: [],
+      lockBad: 'If the door does not open — message or call Nicky.',
+      wifiT: 'Internet', net: 'Network', pass: 'Password', copy: 'Copy password', copied: 'Copied ✓',
+      thanks: 'Thank you for staying with us', seeYou: 'We look forward to welcoming you back to Bansko!',
+      call: 'Call', open: 'Show on the map', forecast: 'Weather in Bansko', wxOff: 'The forecast loads when the internet is on',
+      tBefore: function (n) { return n === 1 ? 'We expect you <b>tomorrow</b>. Check-in from <b>' + CFG.checkin + '</b>.' : 'We expect you in <b>' + n + ' days</b>. Check-in from <b>' + CFG.checkin + '</b>.'; },
+      tArrive: 'We expect you <b>today</b> after ' + CFG.checkin + '. The key fob box code is in “Arrival”.',
+      tStay: 'Enjoy your stay! Everything about the studio is below.',
+      tLast: '<b>Today</b> you leave — check-out by <b>' + CFG.checkout + '</b>. See <a href="#leave">“Check-out”</a>.',
+      tOver: 'Thank you for staying with us! We would love to see you again.',
+      bad: 'This link is incomplete. Please open it again from Nicky’s message.' }
+  };
+
+  /* ---- пътят до вратата (снимките от стария PDF „Instructions how to get to Bansko Studio 11“) ---- */
+  /* ---- паркиране (17.12.2026: табелата IMG_3810 + IMG_3816, Наредбата на Община Банско) ---- */
+  var PAY_URL = 'https://qrpay.nrjsoft.com/pay?serverId=44&zoneId=1'; // QR „Сканирай, за да заплатиш“ от табелата на общината
+  var PARK = [
+    { tag: 'free', img: 'img/park-ulica.jpg', // IMG_3817: вляво реката (платено), вдясно хотелът (безплатно); номерата размазани
+      bg: { b: 'Безплатно', t: 'На улицата — само от страната на хотела', pts: ['Паркирайте успоредно на улицата, от дясната страна — откъм хотела (зелената стрелка)', 'Безплатно е <b>само от страната на хотела</b>'] },
+      en: { b: 'Free', t: 'On the street — hotel side only', pts: ['Park parallel to the street on the right — the hotel side (green arrow)', 'It is free <b>only on the hotel side</b>'] } },
+    { tag: 'paid', img: 'img/park-karta.jpg', pay: true, // IMG_3810 синята табела „Плати с карта“
+      bg: { b: 'Платено', t: 'Отсреща, откъм реката — общинска зона', pts: ['Лявата страна на улицата на снимката горе (червената стрелка)', 'Всеки ден от 08:00 до 18:00 — <b>0,80 € на час</b>. От 18:00 до 08:00 е безплатно', 'Платете веднага след паркиране — иначе слагат <b>скоба</b> или вдигат колата', 'Най-лесно: бутонът отдолу — плащане с карта от телефона', 'Или с приложението PayPark или Urbo Parking — като на табелата горе', 'SMS на <b>13749</b> с номера на колата, както е на табелата (пример: CA1234AB) — 1 SMS = 1 час. Само от българска SIM карта'] },
+      en: { b: 'Paid', t: 'Across the street, river side — municipal zone', pts: ['The left side of the street in the photo above (red arrow)', 'Every day 08:00–18:00 — <b>0.80 € per hour</b>. From 18:00 to 08:00 it is free', 'Pay right after parking — otherwise the car gets a <b>wheel clamp</b> or is towed', 'Easiest: the button below — pay by card on your phone', 'Or with the PayPark or Urbo Parking app — as on the sign above', 'SMS to <b>13749</b> with the plate number as written (e.g. CA1234AB) — 1 SMS = 1 hour. Bulgarian SIM cards only'] } },
+    { tag: 'hotel', img: 'img/parking.jpg',
+      bg: { b: 'Паркингът на хотела', t: 'Пред централния вход — ако има места', pts: ['<b>10 € на ден</b>', 'Попитайте на рецепцията на хотела дали има свободни места — там се и плаща', 'Рецепцията е само за паркинга и храната — за всичко друго пишете на Ники'] },
+      en: { b: 'Hotel car park', t: 'In front of the main entrance — if there is space', pts: ['<b>10 € per day</b>', 'Ask at the hotel reception if there are free spaces — you pay there too', 'The reception is only for parking and meals — for everything else, message Nicky'] } }
+  ];
+  var ROUTE = [
+    { img: 'img/vhod.jpg', bg: 'Влезте през централния вход на хотела', en: 'Enter through the main entrance of the hotel' },
+    { img: 'img/ski-garderob.jpg', bg: 'Като влезете, вдясно ще видите ски гардероба. Веднага след него, пак вдясно, е входът към основната сграда — минете през него', en: 'Once inside, you will see the ski room on your right. Right after it, also on the right, is the entrance to the main building — go through it' },
+    { img: 'img/stalbi.jpg', bg: 'Вляво е асансьорът. Може и по стълбите вляво от коридора — съвсем близо е', en: 'The lift is on the left. You can also take the stairs on the left of the corridor — it is very close' },
+    { img: 'img/koridor.jpg', bg: 'Първи етаж — студио 11 е вляво от стълбите и асансьора', en: 'First floor — Studio 11 is to the left of the stairs and the lift' }
+  ];
+
+  /* ---- влизане с чипа (17.12.2026: черна кутия вдясно от вратата, код 4156) — ▶ снимки от Николай ---- */
+  var ENTRY = [ // 17.12.2026 снимки от Николай: IMG_3720, 3767 (+стрелка капак), 3795 (+стрелка и кодът върху средната редица), 3781, 3785 (+стрелка чип)
+    { img: 'img/chip-1-vrata.jpg?v=2', bg: 'Черната кутия е вдясно от вратата на студио 11', en: 'The black box is to the right of the door of Studio 11' },
+    { img: 'img/chip-2-kapache.jpg?v=2', bg: 'Издърпайте черния капак, както показва стрелката — под него са колелцата с цифрите', en: 'Pull the black cover as the arrow shows — the number wheels are underneath' },
+    { img: 'img/chip-3-kod.jpg?v=3', code: true, bg: 'Завъртете колелцата така, че кодът да е в СРЕДНАТА редица — четирите цифри точно в една линия. Само тогава кутията се отваря', en: 'Turn the wheels so the code is in the MIDDLE row — all four digits exactly in one line. Only then does the box open' },
+    { img: 'img/chip-4-chip.jpg?v=2', bg: 'Отворете кутията и вземете синия чип', en: 'Open the box and take the blue key fob' },
+    { img: 'img/chip-5-vrata.jpg?v=2', bg: 'Допрете чипа до клавиатурата на бравата — на мястото, което показва стрелката', en: 'Hold the fob to the lock keypad — at the spot the arrow shows' },
+    { img: null, bg: 'Бравата ще светне и ще издаде звуков сигнал. Тогава натиснете дръжката надолу — вратата се отваря', en: 'The lock will light up and beep. Then press the handle down — the door opens' },
+    { img: null, bg: 'Затворете кутията, разбъркайте цифрите и върнете черния капак. Пазете чипа през целия престой — с него влизате всеки път', en: 'Close the box, scramble the digits and put the black cover back. Keep the fob for your whole stay — you use it every time you come in' }
+  ];
+
+  /* ---- разделите ---- */
+  var IC = {
+    spa: '<path d="M4 15c2 1.5 4 1.5 6 0s4-1.5 6 0 3 1.5 4 .5"/><path d="M4 19c2 1.5 4 1.5 6 0s4-1.5 6 0 3 1.5 4 .5"/><path d="M8 11V5a2 2 0 0 1 4 0M14 11V5a2 2 0 0 1 4 0M8 7h6"/>',
+    clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+    wifi: '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r=".8"/>',
+    bar: '<path d="M5 4h14l-7 8z"/><path d="M12 12v8M8 20h8"/>',
+    food: '<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10"/><path d="M17 21V3c-2 1-3 4-3 8h3"/>',
+    film: '<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+    tv: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8"/>',
+    heat: '<path d="M12 3c2 3-1 5 1 8 1.5-1 2-2.5 2-4 3 2.5 4 5 4 7a7 7 0 0 1-14 0c0-3 2-5 4-7 0 2 1 3 3 4-1-3 0-5 0-8z"/>',
+    bed: '<path d="M3 18V8M3 13h18v5M21 13a3 3 0 0 0-3-3h-7v3"/><circle cx="7" cy="11" r="1.6"/>',
+    lift: '<path d="M3 6l18-3"/><path d="M12 4.5V9"/><rect x="8" y="9" width="8" height="7" rx="2"/><path d="M8 12.5h8"/>',
+    ski: '<path d="M4 20l16-8M6 21l15-7"/><circle cx="15" cy="5" r="1.6"/><path d="M9 12l3-4 3 2 2 3"/>',
+    water: '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+    phone: '<path d="M6.6 3.5H9l1.4 4-2 1.3a11 11 0 0 0 6.3 6.3l1.3-2 4 1.4v2.4a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/>',
+    door: '<path d="M6 21V4h12v17M4 21h16"/><circle cx="15" cy="12.5" r=".8"/>',
+    trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
+    pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    chat: '<path d="M4 5h16v11H9l-5 4z"/>',
+    bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'
+  };
+  var S = [
+    { id: 'tv', items: [
+      { ic: 'wifi', wifi: true,
+        bg: { t: 'Интернет', pts: ['Сканирайте QR кода (и на табелката в студиото) — или изберете мрежата и копирайте паролата отдолу', '<b>Не виждате мрежата или няма интернет?</b> Рутерът е зад телевизора. Издърпайте кабела на захранването от рутера (кръглата букса отгоре), изчакайте 10 секунди и я пъхнете обратно — след 2–3 минути интернетът се връща', 'Ако връзката спре — свържете се с мрежата на хотела „' + CFG.hotelWifi + '“: безплатна, без парола'] },
+        en: { t: 'Internet', pts: ['Scan the QR code (also on the card in the studio) — or pick the network and copy the password below', '<b>Can’t see the network or no internet?</b> The router is behind the TV. Pull the power cable out of the router (the round plug on top), wait 10 seconds and push it back in — the internet is back in 2–3 minutes', 'If the connection drops — join the hotel network “' + CFG.hotelWifi + '”: free, no password'] } },
+      { ic: 'tv', img: 'img/tv-distancionni.jpg', // IMG_3842: вляво EON, вдясно телевизора (Hitachi); номерата 1–3 = стъпките; без HDMI (Николай: ТВ е настроен само на HDMI)
+        bg: { t: 'Телевизия — над 100 канала', steps: ['Включете телевизора — червеният бутон горе вляво на дистанционното на телевизора', 'Включете EON — червеният бутон горе вдясно на дистанционното EON', 'Бутонът с къщичката на EON — началният екран с каналите и приложенията. Каналите и приложенията се управляват само с дистанционното EON'],
+          pts: ['<b>Няма сигнал или картина?</b> Включете приемника с червения бутон на дистанционното EON (номер 2)', 'Над 100 канала — български и чужди', 'Изпуснахте нещо? Всяко предаване може да се гледа назад до 7 дни — изберете го в програмата'] },
+        en: { t: 'TV — over 100 channels', steps: ['Turn on the TV — the red button top left on the TV remote', 'Turn on EON — the red button top right on the EON remote', 'The house button on EON — the home screen with channels and apps. Use only the EON remote for channels and apps'],
+          pts: ['<b>No signal or picture?</b> Turn on the box with the red button on the EON remote (number 2)', 'Over 100 channels — Bulgarian and international', 'Missed something? Any show can be watched up to 7 days back — pick it in the TV guide'] } },
+      { ic: 'film', img: 'img/tv-prilozheniya.jpg', // IMG_3830 началният екран на EON
+        bg: { t: 'Филми и сериали — безплатно', pts: ['В EON има безплатни приложения: <b>HBO Max</b>, <b>SkyShowtime</b> и <b>Stremio</b> — с най-новите филми и сериали', 'Натиснете къщичката на дистанционното EON (номер 3 на снимката) — приложенията са на началния екран, както на снимката. Абонаментът е наш и е платен — не ви трябва ваш акаунт', 'Моля ви, не излизайте от акаунта в приложенията'] },
+        en: { t: 'Movies and series — free', pts: ['EON has free apps: <b>HBO Max</b>, <b>SkyShowtime</b> and <b>Stremio</b> — with the latest movies and series', 'Press the house button on the EON remote (number 3 in the photo) — the apps are on the home screen, as in the photo. The subscription is ours and paid for — no account of your own needed', 'Please do not log out of the apps'] } },
+    ] },
+    { id: 'spa', items: [
+      { ic: 'spa', img: 'img/basein.jpg',
+        bg: { t: 'Безплатно за вас', pts: ['Басейнът, сауната и парната баня са <b>безплатни</b> за гостите на студиото', '<b>Не е нужна регистрация</b> на рецепцията или каквото и да е друго', 'В студиото има халати — облечете ги и отидете направо в спа зоната'] },
+        en: { t: 'Free for you', pts: ['The pool, sauna and steam bath are <b>free</b> for our guests', '<b>No registration needed</b> at the reception or anywhere else', 'There are bathrobes in the studio — put them on and go straight to the spa'] } },
+      { ic: 'pin', img: 'img/recepcia.jpg',
+        bg: { t: 'Как да стигнете до спа зоната', steps: ['Облечете халатите от студиото и слезте до рецепцията', 'Срещу централния вход, малко след рецепцията, е входът към вътрешния двор', 'В двора завийте надясно', 'Слезте по стълбите — голямата витрина е входът към басейна и спа зоната'] },
+        en: { t: 'How to get to the spa', steps: ['Put on the bathrobes from the studio and go down to the reception', 'Opposite the main entrance, just past the reception, is the way into the inner courtyard', 'In the courtyard turn right', 'Go down the stairs — the large glass front is the entrance to the pool and spa'] },
+        more: ['img/dvor.jpg', 'img/spa-vhod.jpg'] },
+      { ic: 'clock',
+        bg: { t: 'Работно време', pts: ['Басейн, сауна и парна баня — обикновено от 10:00 до 20:00', 'Извън сезона (напр. април) и в някои дни хотелът може да не пуска сауната или вътрешния басейн. През лятото работи външният басейн'] },
+        en: { t: 'Opening hours', pts: ['Pool, sauna and steam bath — usually 10:00 to 20:00', 'Off-season (e.g. April) and on some days the hotel may not run the sauna or the indoor pool. In summer the outdoor pool is open'] } }
+    ] },
+    { id: 'food', items: [ // 17.12.2026 от Николай
+      { ic: 'food',
+        bg: { t: 'Закуска и вечеря — домашна храна', pts: ['Домашно приготвена и много вкусна храна, от добри продукти — на блок маса', '<b>Закуска — 5 €</b>', '<b>Вечеря — 10 €</b>, с безплатна чаша вино, бира или вода', 'Плаща се на рецепцията', 'За часовете на закуската и вечерята попитайте на рецепцията'], how: 'Как да стигнете до ресторанта', steps2: ['Влезте в бара на хотела', 'Слезте по стълбите надолу — там е ресторантът'] },
+        en: { t: 'Breakfast and dinner — home cooking', pts: ['Home-cooked, really tasty food from good produce — buffet style', '<b>Breakfast — 5 €</b>', '<b>Dinner — 10 €</b>, with a free glass of wine, beer or water', 'Pay at the reception', 'Ask the reception for breakfast and dinner times'], how: 'How to find the restaurant', steps2: ['Go into the hotel bar', 'Take the stairs down — the restaurant is there'] } },
+      { ic: 'bar',
+        bg: { t: 'Барът на хотела', pts: ['Много хубав и приятен бар — през него се минава към ресторанта', '<b>Отлични цени</b>', 'Местен и вносен алкохол'] },
+        en: { t: 'The hotel bar', pts: ['A really nice, cosy bar — you pass through it to the restaurant', '<b>Great prices</b>', 'Local and imported drinks'] } }
+    ] },
+    { id: 'studio', items: [
+      { ic: 'water', img: 'img/bojler-1.jpg', more: ['img/bojler-2.jpg'],
+        bg: { t: 'Топла вода', pts: ['Бойлерът се управлява дистанционно през Wi‑Fi — когато пристигнете, ще имате топла вода', '<b>Няма топла вода?</b> Погледнете таблото на бойлера — стъкленото табло вляво от вратата на банята, до ключа за лампата', 'Свети в <b style="color:#ff6b5e">червено</b> — бойлерът е включен и загрява', 'Свети в <b style="color:#6fb3ff">синьо</b> — бойлерът е изключен. Включете го, като докоснете знака с капката — ще светне в червено и водата ще се затопли'] },
+        en: { t: 'Hot water', pts: ['The water heater is controlled remotely over Wi‑Fi — there will be hot water when you arrive', '<b>No hot water?</b> Check the water heater panel — the glass panel to the left of the bathroom door, next to the light switch', 'Lit <b style="color:#ff6b5e">red</b> — the heater is on and heating', 'Lit <b style="color:#6fb3ff">blue</b> — the heater is off. Turn it on by touching the drop symbol — it lights up red and the water heats up'] } },
+      { ic: 'heat', img: 'img/konvektor.jpg',
+        bg: { t: 'Отопление', pts: ['Конвекторът е в стаята, до прозореца — той също се управлява дистанционно и ще ви е топло', 'Искате по-топло или по-хладно? На таблото на конвектора: стрелката <b>горе</b> — по-топло, стрелката <b>долу</b> — по-хладно. Температурата се вижда на екрана', '<b>Моля ви, не изключвайте конвектора</b> — не натискайте бутона със знака за изключване (вляво от стрелките)'] },
+        en: { t: 'Heating', pts: ['The convector heater is in the room, by the window — it is also controlled remotely, so it will be warm', 'Want it warmer or cooler? On the convector panel: the <b>top</b> arrow — warmer, the <b>bottom</b> arrow — cooler. The temperature shows on the screen', '<b>Please do not switch the convector off</b> — don’t press the button with the power symbol (left of the arrows)'] } }
+    ] },
+    { id: 'ski', items: [
+      { ic: 'lift', img: 'img/planina.jpg', map: 'Bansko Gondola Lift',
+        bg: { t: 'Кабинковият лифт', sub: '5 мин пеша', pts: ['Не ви трябва кола — лифтът е на 5 минути пеша', 'Там има и гардероби под наем с нова екипировка — цените са същите'] },
+        en: { t: 'The gondola lift', sub: '5 min walk', pts: ['You don’t need a car — the lift is a 5-minute walk', 'There are also rental shops there with newer equipment — same prices'] } },
+      { ic: 'ski',
+        bg: { t: 'Идвате със свои ски?', sub: 'Съвет от Ники', pts: ['Оставете екипировката в някой от ски гардеробите до лифта — около <b>2 € на ден</b>', 'Лифтът е само на 5 минути, но със ските, щеките и обувките ходенето всеки ден е неудобно', 'Сутрин отивате с леки обувки, обувате се до лифта — вечер се прибирате без товар'] },
+        en: { t: 'Bringing your own skis?', sub: 'Nicky’s tip', pts: ['Leave your gear in one of the ski lockers next to the lift — about <b>2 € per day</b>', 'The lift is only 5 minutes away, but walking there every day with skis, poles and boots is awkward', 'Walk over in comfortable shoes in the morning, change at the lift — come back with nothing to carry'] } },
+      { ic: 'ski', weather: true,
+        bg: { t: 'Времето в Банско' }, en: { t: 'Weather in Bansko' } }
+    ] },
+    { id: 'help', items: [
+      { ic: 'bolt', img: 'img/elektro-tablo.jpg',
+        bg: { t: 'Няма ток', pts: ['Ел. таблото е <b>над входната врата</b> (отвътре) — отворете прозрачното капаче', 'Вляво е <b>синият главен бушон</b> — ако е паднал надолу, вдигнете го нагоре', 'Ако е паднал някой от оранжевите — вдигнете и него нагоре', 'Пада отново? Изключете последния уред, който сте включили, и пишете на Ники'] },
+        en: { t: 'Power cut', pts: ['The fuse box is <b>above the entrance door</b> (inside) — open the clear cover', 'On the left is the <b>blue main switch</b> — if it has dropped down, push it back up', 'If one of the orange switches has dropped — push it up as well', 'Keeps tripping? Unplug the last appliance you switched on and message Nicky'] } },
+      { ic: 'wifi', img: 'img/ruter.jpg',
+        bg: { t: 'Няма интернет', pts: ['Рутерът е зад телевизора — бялата кутия, закачена отзад', 'Издърпайте кабела на захранването от рутера (кръглата букса отгоре — виж стрелката), изчакайте 10 секунди и я пъхнете обратно', 'След 2–3 минути интернетът се връща. Междувременно — мрежата на хотела „' + CFG.hotelWifi + '“, без парола'] },
+        en: { t: 'No internet', pts: ['The router is behind the TV — the white box mounted at the back', 'Pull the power cable out of the router (the round plug on top — see the arrow), wait 10 seconds and push it back in', 'The internet is back in 2–3 minutes. Meanwhile — the hotel network “' + CFG.hotelWifi + '”, no password'] } },
+      { ic: 'water', img: 'img/glaven-kran.jpg',
+        bg: { t: 'Теч на вода', pts: ['<b>Тече от мивката в кухнята?</b> Под нея има два крана — те спират водата само към мивката', '<b>Тече другаде?</b> Спрете главния кран: в банята има бяло капаче на стената (1) — отворете го', 'Вътре е главният спирателен кран (2) — завъртете дръжката напречно на тръбата и водата спира', 'После веднага пишете или се обадете на Ники'] },
+        en: { t: 'Water leak', pts: ['<b>Leak at the kitchen sink?</b> Under it there are two valves — they shut off the water to the sink only', '<b>Leak somewhere else?</b> Close the main valve: in the bathroom there is a white hatch on the wall (1) — open it', 'Inside is the main shut-off valve (2) — turn the handle across the pipe and the water stops', 'Then message or call Nicky right away'] } },
+      { ic: 'door',
+        bg: { t: 'Вратата не се отваря', pts: ['Допрете чипа още веднъж до мястото със стрелката и изчакайте светлината и звука — после натиснете дръжката', 'Ако пак не става — пишете или се обадете на Ники'] },
+        en: { t: 'The door won’t open', pts: ['Hold the fob to the spot with the arrow again and wait for the light and the beep — then press the handle', 'If it still won’t open — message or call Nicky'] } },
+      { ic: 'phone', contact: true,
+        bg: { t: 'Ники — денем и нощем', pts: ['Телефон, Viber и WhatsApp: ' + CFG.hostPhone] },
+        en: { t: 'Nicky — day and night', pts: ['Phone, Viber and WhatsApp: ' + CFG.hostPhone] } }
+    ] },
+    { id: 'leave', items: [
+      { ic: 'clock',
+        bg: { t: 'Освобождаване до ' + CFG.checkout, pts: ['<b>Моля ви, не изключвайте никакви уреди</b> — бойлера, конвектора и другите. Те се управляват дистанционно и ако бъдат изключени, не можем да ги включим отново за следващите гости', 'Върнете чипа в черната кутия вдясно от вратата, затворете я и разбъркайте цифрите'] },
+        en: { t: 'Check-out by ' + CFG.checkout, pts: ['<b>Please do not switch off any appliances</b> — the water heater, the convector or anything else. They are controlled remotely, and once switched off we cannot turn them back on for the next guests', 'Put the key fob back in the black box to the right of the door, close it and scramble the digits'] } },
+      { ic: 'trash',
+        bg: { t: 'Боклукът', pts: ['Контейнерът за боклук е на улицата, вляво от хотела'] },
+        en: { t: 'Rubbish', pts: ['The rubbish bin is on the street, to the left of the hotel'] } }
+    ] }
+  ];
+
+  /* ---- данните на госта от линка ---- */
+  var KEY = 'studio11';
+  function decode(s) {
+    try {
+      s = s.replace(/^h/, '').replace(/[^0-9a-f]/g, '');
+      var r = ''; for (var j = 0; j + 1 < s.length; j += 2) r += String.fromCharCode(parseInt(s.substr(j, 2), 16));
+      var o = ''; for (var i = 0; i < r.length; i++) o += String.fromCharCode(r.charCodeAt(i) ^ KEY.charCodeAt(i % KEY.length));
+      return JSON.parse(decodeURIComponent(escape(o)));
+    } catch (e) { return null; }
+  }
+  var hs = location.hash.slice(1);
+  var G = hs ? decode(hs) : {};
+  var lang = (G && G.l) || 'bg';
+  try { lang = localStorage.getItem('s11-lang') || lang; } catch (e) {}
+
+  function p2(n) { return n < 10 ? '0' + n : '' + n; }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()); }
+  function days(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); }
+  function range(a, b) {
+    var A = a.split('-'), B = b.split('-'), M = T[lang].months;
+    if (A[1] === B[1]) return +A[2] + '–' + +B[2] + ' ' + M[+A[1] - 1];
+    return +A[2] + ' ' + M[+A[1] - 1] + ' – ' + +B[2] + ' ' + M[+B[1] - 1];
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function sv(n) { return '<svg viewBox="0 0 24 24">' + IC[n] + '</svg>'; }
+  var PH = CFG.hostPhone.replace(/\s/g, '');
+  function hostName() { return lang === 'en' ? CFG.hostNameEn : CFG.hostName; }
+
+  function body(t) {
+    var h = '';
+    if (t.steps) h += '<ol class="st">' + t.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol>';
+    if (t.pts) h += '<ul class="pl">' + t.pts.map(function (s) { return '<li>' + esc(s).replace(/&lt;(\/?)b( style=&quot;color:#[0-9a-f]{6}&quot;)?&gt;/g, function (m, c, st) { return '<' + c + 'b' + (st ? st.replace(/&quot;/g, '"') : '') + '>'; }) + '</li>'; }).join('') + '</ul>';
+    if (t.steps2) h += '<div class="ct" style="font-size:18px;margin-top:14px">' + esc(t.how) + '</div><ol class="st">' + t.steps2.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>';
+    return h;
+  }
+  function card(it) {
+    var t = it[lang], h = '';
+    if (it.img) h += '<img loading="lazy" src="' + it.img + '" alt="">';
+    h += '<div class="cb">' + body(t);
+    if (it.wifi) h += '<img class="qr" src="img/wifi-qr.svg" alt="Wi-Fi QR"><dl class="wf"><dt>' + esc(T[lang].net) + '</dt><dd>' + esc(CFG.wifiName) + '</dd><dt>' + esc(T[lang].pass) + '</dt><dd>' + esc(CFG.wifiPassword) + '</dd></dl><button class="copy" data-copy="' + esc(CFG.wifiPassword) + '">' + esc(T[lang].copy) + '</button>';
+    if (it.weather) h += '<div class="wx" id="wx"></div>';
+    if (it.map) h += '<a class="btn o" target="_blank" rel="noopener" href="' + GMAPS_Q(it.map) + '">' + sv('pin') + esc(T[lang].open) + '</a>';
+    if (it.contact) h += '<a class="btn" href="tel:' + PH + '">' + sv('phone') + esc(T[lang].call) + '</a>';
+    h += '</div>';
+    (it.more || []).forEach(function (m) { h += '<img loading="lazy" src="' + m + '" alt="">'; });
+    return h;
+  }
+
+  function render() {
+    var L = T[lang];
+    document.documentElement.lang = lang;
+    if (G === null) { document.getElementById('app').innerHTML = '<div class="err">' + esc(L.bad) + '</div>'; return; }
+    var td = today(), a = G.a, d = G.d, state = '';
+    if (a && d) state = td < a ? 'before' : td === a ? 'arrive' : td < d ? 'stay' : td === d ? 'last' : 'over';
+    var h = '<header class="hero"><div class="brand">BANSKO <b>·</b> STUDIO 11</div><button class="langb" id="lang">' + (lang === 'bg' ? 'EN' : 'BG') + '</button>' +
+      '<div class="k">' + esc(L.place) + '</div><h1>' + esc(L.welcome) + '</h1><div class="nm">' + esc(L.name) + '</div>';
+    if (G.n) h += '<div class="g">' + esc(G.n) + '</div>';
+    if (a && d) { var n = days(a, d); h += '<div class="d">' + esc(range(a, d)) + ' · ' + n + ' ' + L.nights[n === 1 ? 0 : 1] + '</div>'; }
+    var msg = state === 'before' ? L.tBefore(days(td, a)) : state === 'arrive' ? L.tArrive : state === 'stay' ? L.tStay : state === 'last' ? L.tLast : state === 'over' ? L.tOver : '';
+    if (msg) h += '<div class="today">' + msg + '</div>';
+    h += '</header>';
+
+    h += '<nav id="nav"><a href="#arrive">' + esc(L.arrive) + '</a>' + S.map(function (s) { return '<a href="#' + s.id + '">' + esc(L[s.id]) + '</a>'; }).join('') + '</nav>';
+
+    /* Пристигане */
+    h += '<section id="arrive"><h2>' + esc(L.arrive) + '</h2><p class="lead">' + esc(L.arriveLead) + '</p>';
+    h += '<div class="navb"><a class="btn" target="_blank" rel="noopener" href="' + CFG.mapsLink + '">' + sv('pin') + 'Google Maps</a>' +
+      '<a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?q=' + encodeURIComponent(CFG.wazeQ) + '&navigate=yes">' + sv('pin') + 'Waze</a></div>';
+    h += '<div class="imp" data-h="' + esc(L.impH) + '">' + esc(L.imp) + '</div>';
+    h += '<h3 class="ct" style="margin:22px 0 4px">' + esc(lang === 'en' ? 'Parking' : 'Паркиране') + '</h3>';
+    PARK.forEach(function (p) {
+      var t = p[lang];
+      h += '<div class="card park ' + p.tag + '">' + (p.img ? '<img loading="lazy" src="' + p.img + '" alt="">' : '') + '<div class="cb"><span class="badge">' + esc(t.b) + '</span><div class="ct">' + esc(t.t) + '</div>' +
+        '<ul class="pl">' + t.pts.map(function (x) { return '<li>' + x.replace('{HP}', esc(CFG.hotelParking[lang])) + '</li>'; }).join('') + '</ul>' +
+        (p.pay ? '<a class="btn" target="_blank" rel="noopener" href="' + PAY_URL + '">' + esc(lang === 'en' ? 'Pay for parking' : 'Платете паркирането') + '</a>' : '') + '</div></div>';
+    });
+    h += '<h3 class="ct" style="margin:22px 0 4px">' + esc(lang === 'en' ? 'Video: the way to Studio 11' : 'Видео: пътят до студио 11') + '</h3><div class="card"><video src="video/pat-do-studioto.mp4" poster="video/pat-do-studioto.jpg" controls playsinline preload="none" style="display:block;width:100%;height:auto;background:#000"></video></div>';
+    ROUTE.forEach(function (r, i) {
+      h += '<div class="card"><img loading="lazy" src="' + r.img + '" alt=""><div class="cb"><ol class="st" style="counter-reset:s ' + i + '"><li>' + esc(r[lang]) + '</li></ol></div></div>';
+    });
+    /* кодът */
+    var code = state !== 'over' ? String(G.c || CFG.boxCode).replace(/\D/g, '') : '';
+    if (code) h += '<div class="code"><div class="k">' + esc(L.codeH) + '</div><div class="v">' + esc(code) + '</div><small>' + esc(L.codeSub) + '</small></div>';
+    else h += '<div class="code wait"><div class="k">' + esc(L.codeH) + '</div><div class="v">' + esc(state === 'over' ? L.codeOver : L.codeNone) + '</div></div>';
+    h += '<h3 class="ct" style="margin:22px 0 4px">' + esc(L.lockH) + '</h3>';
+    ENTRY.forEach(function (u, i) {
+      var txt = esc(u[lang]) + (u.code && code ? ' <b style="color:var(--red2);letter-spacing:.12em">' + esc(code) + '</b>' : '');
+      var ov = u.code && code ? '<span class="kov">' + code.split('').map(function (c) { return '<b>' + esc(c) + '</b>'; }).join('') + '</span>' : '';
+      h += '<div class="card">' + (u.img ? '<div class="kim"><img loading="lazy" src="' + u.img + '" alt="">' + ov + '</div>' : '') + '<div class="cb"><ol class="st" style="counter-reset:s ' + i + '"><li>' + txt + '</li></ol></div></div>';
+    });
+    h += '<p class="note">' + esc(L.lockBad) + '</p>';
+    h += '</section>';
+
+    /* разделите */
+    S.forEach(function (s) {
+      h += '<section id="' + s.id + '"><h2>' + esc(L[s.id]) + '</h2>';
+      s.items.forEach(function (it, i) {
+        var t = it[lang], open = i === 0 || (s.id === 'leave' && state === 'last');
+        h += '<details' + (it.weather ? ' data-wx' : '') + (open ? ' open' : '') + '><summary><span class="th">' + sv(it.ic) + '</span><span class="tt">' + esc(t.t) + (t.sub ? '<small>' + esc(t.sub) + '</small>' : '') + '</span></summary><div class="card">' + card(it) + '</div></details>';
+      });
+      h += '</section>';
+    });
+
+    h += '<div class="bye"><div class="g">' + esc(L.thanks) + '</div><p class="lead" style="margin:8px 0 0">' + esc(L.seeYou) + '</p></div>';
+    var V = lang === 'bg'
+      ? { k: 'Още едно наше място', t: 'Спа Вила Мезинска', p: 'Цялата вила с джакузи и сауна в Родопите — Широка лъка, до ски центъра Пампорово. За семейство или приятели.', b: 'Вижте вилата' }
+      : { k: 'Another place of ours', t: 'Spa Villa Mezinska', p: 'The whole villa with a hot tub and sauna in the Rhodope Mountains — Shiroka Laka, near Pamporovo ski resort. For family or friends.', b: 'See the villa' };
+    h += '<div class="vila"><img loading="lazy" src="img/vila-mezinska.jpg" alt=""><div class="cb"><div class="k">' + esc(V.k) + '</div><h3>' + esc(V.t) + '</h3><p>' + esc(V.p) + '</p><a class="btn" target="_blank" rel="noopener" href="https://spavillamezinska.com/">' + esc(V.b) + '</a></div></div>';
+    h += '<footer>BANSKO · STUDIO 11<br>Maria Antoaneta Residence</footer>';
+    h += '<div class="bar"><a class="btn" href="tel:' + PH + '">' + sv('phone') + esc(hostName()) + '</a><a class="btn o" href="viber://chat?number=' + encodeURIComponent(PH) + '">' + sv('chat') + 'Viber</a><a class="btn o" href="https://wa.me/' + PH.replace(/\D/g, '') + '">' + sv('chat') + 'WhatsApp</a></div>';
+    document.getElementById('app').innerHTML = h;
+    wire();
+  }
+
+  function wire() {
+    document.getElementById('lang').onclick = function () {
+      lang = lang === 'bg' ? 'en' : 'bg'; try { localStorage.setItem('s11-lang', lang); } catch (e) {}
+      var y = scrollY; render(); scrollTo(0, y);
+    };
+    document.querySelectorAll('[data-copy]').forEach(function (b) {
+      b.onclick = function () { var done = function () { b.textContent = T[lang].copied; }; if (navigator.clipboard) navigator.clipboard.writeText(b.getAttribute('data-copy')).then(done, done); else done(); };
+    });
+    var wx = document.querySelector('details[data-wx]');
+    if (wx) { if (wx.open) loadWx(); else wx.addEventListener('toggle', loadWx, { once: true }); }
+    var links = document.querySelectorAll('#nav a');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (l) { l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id); }); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('section[id]').forEach(function (el) { io.observe(el); });
+  }
+
+  function loadWx() {
+    var box = document.getElementById('wx'); if (!box) return;
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=' + CFG.lat + '&longitude=' + CFG.lon + '&daily=temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FSofia&forecast_days=4')
+      .then(function (r) { return r.json(); }).then(function (j) {
+        box.innerHTML = j.daily.time.map(function (t, i) {
+          var sn = j.daily.snowfall_sum[i];
+          return '<div>' + esc(T[lang].days[new Date(t + 'T12:00').getDay()]) + '<b>' + Math.round(j.daily.temperature_2m_max[i]) + '°</b>' + Math.round(j.daily.temperature_2m_min[i]) + '°' + (sn > 0.4 ? '<small>❄ ' + Math.round(sn) + ' cm</small>' : '') + '</div>';
+        }).join('');
+      }).catch(function () { box.textContent = T[lang].wxOff; });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
