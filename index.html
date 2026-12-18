@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="bg">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -306,7 +306,7 @@ footer{padding:30px 20px 120px;text-align:center;color:var(--muted);font-size:13
   }
   var hs = location.hash.slice(1);
   var G = hs ? decode(hs) : {};
-  var lang = (G && G.l) || 'bg';
+  var lang = (G && G.l) || 'en';
   try { lang = localStorage.getItem('s11-lang') || lang; } catch (e) {}
 
   function p2(n) { return n < 10 ? '0' + n : '' + n; }
